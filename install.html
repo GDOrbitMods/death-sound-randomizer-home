@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#0d0816">
+	<title>Install — Death Sound Randomizer</title>
+	<style>
+		* { box-sizing: border-box; }
+		body {
+			margin: 0;
+			min-height: 100vh;
+			display: grid;
+			place-items: center;
+			padding: 28px;
+			color: #f7f2ff;
+			background: radial-gradient(ellipse at 50% 42%, #26133f 0%, #120b20 45%, #0a0710 100%);
+			font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+		}
+		main { width: min(100%, 720px); text-align: center; }
+		.logo {
+			width: 76px;
+			height: 76px;
+			margin: 0 auto 30px;
+			border: 1px solid #bd79ff;
+			border-radius: 22px;
+			box-shadow: 0 0 34px #a347f255, inset 0 0 20px #c57dff22;
+			overflow: hidden;
+		}
+		.logo img { width: 100%; height: 100%; object-fit: cover; }
+		.eyebrow {
+			margin: 0 0 15px;
+			color: #c797ff;
+			font-size: 12px;
+			font-weight: 700;
+			letter-spacing: .22em;
+			text-transform: uppercase;
+		}
+		h1 {
+			margin: 0 0 30px;
+			font-size: clamp(2.5rem, 8vw, 5rem);
+			line-height: .98;
+			letter-spacing: -.055em;
+			text-shadow: 0 0 34px #b24cff45;
+		}
+		.actions {
+			display: flex;
+			justify-content: center;
+			flex-wrap: wrap;
+			gap: 12px;
+		}
+		.button {
+			display: inline-flex;
+			align-items: center;
+			gap: 10px;
+			padding: 14px 22px;
+			border: 1px solid #d5a5ff;
+			border-radius: 10px;
+			color: #fff;
+			background: linear-gradient(135deg, #9b42e8, #742fc1);
+			box-shadow: 0 0 25px #9b42e855;
+			font-size: 15px;
+			font-weight: 700;
+			text-decoration: none;
+			transition: transform .18s ease, box-shadow .18s ease;
+		}
+		.button:hover { transform: translateY(-2px); box-shadow: 0 0 34px #b45cff88; }
+		.button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+		.back { margin-top: 32px; color: #b7a9c8; font-size: 14px; }
+		.back a { color: #c797ff; }
+	</style>
+</head>
+<body>
+	<main>
+		<div class="logo"><img src="assets/logo.png" alt="OrbitalGD logo"></div>
+		<p class="eyebrow">Choose an installation method</p>
+		<h1>Install</h1>
+		<div class="actions">
+			<a class="button" href="https://geode-sdk.org/mods/" target="_blank" rel="noopener noreferrer">
+				<span aria-hidden="true">↗</span> See On Geode
+			</a>
+			<a class="button" href="https://github.com/OrbitalGD/death-sound-randomizer/releases" target="_blank" rel="noopener noreferrer">
+				<span aria-hidden="true">↓</span> Manual Download
+			</a>
+		</div>
+		<p class="back"><a href="index.html">Back to homepage</a></p>
+	</main>
+</body>
+</html>
